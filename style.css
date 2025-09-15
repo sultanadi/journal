@@ -1,0 +1,30 @@
+header{
+    background-color: rgb(42, 44, 46);
+    color:white;
+    padding: 1em 100px;
+}
+.headcontain{
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+}    
+a{ 
+    color: white;
+    margin-left: 15px;
+}
+main{
+    background-color: beige;
+    font-family: sans-serif;
+    font-style: italic;
+}
+main a{
+    color: blueviolet; 
+    display: inline-table;
+}
+footer{
+     background-color: rgb(42, 44, 46);
+    color:white;
+    padding: 1em 100px;
+
+}
+
